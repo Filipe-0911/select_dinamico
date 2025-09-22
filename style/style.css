@@ -38,10 +38,6 @@ label {
     font-weight: bold;
 }
 
-select {
-    width: 300px;
-}
-
 .ts-control {
     border-radius: 5px ;
 }

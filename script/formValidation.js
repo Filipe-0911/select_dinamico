@@ -1,8 +1,8 @@
-// Espera o carregamento da página
+// espera o carregamento da página
 (() => {
     'use strict'
 
-    // Seleciona todos os formulários que precisam de validação
+    // seleciona todos os formulários que precisam de validação
     const forms = document.querySelectorAll('.needs-validation')
 
     Array.from(forms).forEach(form => {
