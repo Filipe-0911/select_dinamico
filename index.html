@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/tom-select/dist/css/tom-select.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/tom-select/dist/js/tom-select.complete.min.js"></script>
+    <link rel="stylesheet" href="style/style.css">
+</head>
+
+<body>
+    <label for="assunto">Escolha um assunto:</label>
+    <select id="assunto" name="assunto">
+        <option value="" disabled selected>Selecione um assunto</option>
+        <optgroup label="Tecnologia">
+            <option data-categoria="Tecnologia" value="html">HTML</option>
+            <option data-categoria="Tecnologia" value="css">CSS</option>
+            <option data-categoria="Tecnologia" value="javascript">JavaScript</option>
+        </optgroup>
+        <optgroup label="Ciências">
+            <option data-categoria="Ciências" value="fisica">Física</option>
+            <option data-categoria="Ciências" value="quimica">Química</option>
+            <option data-categoria="Ciências" value="biologia">Biologia</option>
+        </optgroup>
+        <optgroup label="Artes">
+            <option data-categoria="Artes" value="musica">Música</option>
+            <option data-categoria="Artes" value="pintura">Pintura</option>
+            <option data-categoria="Artes" value="escultura">Escultura</option>
+        </optgroup>
+    </select>
+
+    <div id="selecionados"></div>
+</body>
+
+<script src="script/script.js"></script>
+<script src="script/tomselect.js"></script>
+
+</html>
