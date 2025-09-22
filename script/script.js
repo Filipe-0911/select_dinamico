@@ -19,19 +19,7 @@ select.addEventListener("change", () => {
 
     // evita duplicados
     if (!document.querySelector(`[data-valor="${valor}"]`)) {
-        const tag = document.createElement("span");
-        tag.textContent = categoria + " - " + texto + " ✖";
-        tag.dataset.valor = valor;
-        tag.style.padding = "5px 10px";
-        tag.style.margin = "5px";
-        tag.style.border = "1px solid #ccc";
-        tag.style.borderRadius = "12px";
-        tag.style.display = "inline-block";
-        tag.style.cursor = "pointer";
-
-        // remover ao clicar
-        tag.addEventListener("click", () => tag.remove());
-
+        const tag = criaElementoDoSelect(valor, texto, categoria);
         assuntosSelecionados.appendChild(tag);
     }
 
@@ -55,7 +43,16 @@ operadoresSelect.addEventListener("change", () => {
 
     // evita duplicados
     if (!document.querySelector(`[data-valor="${valor}"]`)) {
-        const tag = document.createElement("span");
+        const tag = criaElementoDoSelect(valor, texto, categoria);
+        operadoresSelecionados.appendChild(tag);
+    }
+
+    // reseta select
+    operadoresSelect.selectedIndex = -1;
+});
+
+function criaElementoDoSelect (valor, texto, categoria) {
+    const tag = document.createElement("span");
         tag.textContent = categoria + " - " + texto + " ✖";
         tag.dataset.valor = valor;
         tag.style.padding = "5px 10px";
@@ -65,12 +62,6 @@ operadoresSelect.addEventListener("change", () => {
         tag.style.display = "inline-block";
         tag.style.cursor = "pointer";
 
-        // remover ao clicar
         tag.addEventListener("click", () => tag.remove());
-
-        operadoresSelecionados.appendChild(tag);
-    }
-
-    // reseta select
-    operadoresSelect.selectedIndex = -1;
-});
+    return tag;
+}
