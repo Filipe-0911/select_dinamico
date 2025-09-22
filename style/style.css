@@ -41,3 +41,17 @@ label {
 select {
     width: 300px;
 }
+
+.ts-control {
+    border-radius: 5px ;
+}
+
+@media (max-width: 600px) {
+    body {
+        margin: 1em 5%;
+    }
+
+    select {
+        width: 100%;
+    }
+}
