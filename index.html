@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,27 +11,55 @@
 </head>
 
 <body>
-    <label for="assunto">Escolha um assunto:</label>
-    <select id="assunto" name="assunto">
-        <option value="" disabled selected>Selecione um assunto</option>
-        <optgroup label="Tecnologia">
-            <option data-categoria="Tecnologia" value="html">HTML</option>
-            <option data-categoria="Tecnologia" value="css">CSS</option>
-            <option data-categoria="Tecnologia" value="javascript">JavaScript</option>
-        </optgroup>
-        <optgroup label="Ciências">
-            <option data-categoria="Ciências" value="fisica">Física</option>
-            <option data-categoria="Ciências" value="quimica">Química</option>
-            <option data-categoria="Ciências" value="biologia">Biologia</option>
-        </optgroup>
-        <optgroup label="Artes">
-            <option data-categoria="Artes" value="musica">Música</option>
-            <option data-categoria="Artes" value="pintura">Pintura</option>
-            <option data-categoria="Artes" value="escultura">Escultura</option>
-        </optgroup>
-    </select>
-
-    <div id="selecionados"></div>
+    <form id="formulario">
+        <fieldset>
+            <legend>Escolha um assunto:</legend>
+            <!-- <label for="assunto">Escolha um assunto:</label> -->
+            <select id="assunto" name="assunto">
+                <option value="" disabled selected>Selecione um assunto</option>
+                <optgroup label="Tecnologia">
+                    <option data-categoria="Tecnologia" value="html">HTML</option>
+                    <option data-categoria="Tecnologia" value="css">CSS</option>
+                    <option data-categoria="Tecnologia" value="javascript">JavaScript</option>
+                </optgroup>
+                <optgroup label="Ciências">
+                    <option data-categoria="Ciências" value="fisica">Física</option>
+                    <option data-categoria="Ciências" value="quimica">Química</option>
+                    <option data-categoria="Ciências" value="biologia">Biologia</option>
+                </optgroup>
+                <optgroup label="Artes">
+                    <option data-categoria="Artes" value="musica">Música</option>
+                    <option data-categoria="Artes" value="pintura">Pintura</option>
+                    <option data-categoria="Artes" value="escultura">Escultura</option>
+                </optgroup>
+            </select>
+            <div id="assuntos_selecionados"></div>
+        </fieldset>
+        <fieldset>
+            <legend>Operadores: </legend>
+            <select id="operadores" name="operadores">
+                <option value="" disabled selected>Selecione um operador</option>
+                <optgroup label="AIM1">
+                    <option data-categoria="AIM1" value="SO Godoy">SO Godoy</option>
+                    <option data-categoria="AIM1" value="SO Wagner">SO Wagner</option>
+                    <option data-categoria="AIM1" value="SO Villalba">SO Villalba</option>
+                    <option data-categoria="AIM1" value="1S Trindade">1S Trindade</option>
+                    <option data-categoria="AIM1" value="1S França">1S França</option>
+                </optgroup>
+                <optgroup label="AIM2">
+                    <option data-categoria="AIM2" value="1S Danielle Alonso">1S Danielle Alonso</option>
+                    <option data-categoria="AIM2" value="1S Lacerda">1S Lacerda</option>
+                    <option data-categoria="AIM2" value="2S Myrian">2S Myrian</option>
+                    <option data-categoria="AIM2" value="2S Alcione">2S Alcione</option>
+                    <option data-categoria="AIM2" value="2S Julia">2S Julia</option>
+                    <option data-categoria="AIM2" value="2S Rayane">2S Rayane</option>
+                    <option data-categoria="AIM2" value="2S Andrade">2S Andrade</option>
+                    <option data-categoria="AIM2" value="3S Contreva">3S Contreva</option>
+                </optgroup>
+            </select>
+            <div id="operadores_selecionados"></div>
+        </fieldset>
+    </form>
 </body>
 
 <script src="script/script.js"></script>
