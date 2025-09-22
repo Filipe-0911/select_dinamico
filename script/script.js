@@ -1,5 +1,5 @@
-const select = document.getElementById("assunto");
-const operadoresSelect = document.getElementById("operadores");
+const select = document.getElementById("validationCustom02");
+const operadoresSelect = document.getElementById("validationCustom03");
 const assuntosSelecionados = document.getElementById("assuntos_selecionados");
 const operadoresSelecionados = document.getElementById("operadores_selecionados");
 

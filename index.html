@@ -7,14 +7,23 @@
     <title>Document</title>
     <link href="https://cdn.jsdelivr.net/npm/tom-select/dist/css/tom-select.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/tom-select/dist/js/tom-select.complete.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="style/style.css">
 </head>
 
 <body>
-    <form id="formulario">
+    <form id="formulario" class="row g-3 needs-validation" novalidate>
+        <fieldset>
+            <label for="validationCustom01" class="form-label">First name</label>
+            <input type="text" class="form-control" id="validationCustom01" value="" required>
+            <div class="invalid-feedback">
+                Favor preencher o nome.
+            </div>
+        </fieldset>
         <fieldset>
             <legend>Escolha um assunto:</legend>
-            <select id="assunto" name="assunto">
+            <select name="assunto" id="validationCustom02" required>
                 <option value="" disabled selected>Selecione um assunto</option>
                 <optgroup label="Tecnologia">
                     <option data-categoria="Tecnologia" value="html">HTML</option>
@@ -33,10 +42,13 @@
                 </optgroup>
             </select>
             <div id="assuntos_selecionados"></div>
+            <div class="invalid-feedback">
+                Favor escolher um assunto.
+            </div>
         </fieldset>
         <fieldset>
             <legend>Operadores: </legend>
-            <select id="operadores" name="operadores">
+            <select name="operadores" id="validationCustom03" required>
                 <option value="" disabled selected>Selecione um operador</option>
                 <optgroup label="AIM1">
                     <option data-categoria="AIM1" value="SO Godoy">SO Godoy</option>
@@ -57,11 +69,27 @@
                 </optgroup>
             </select>
             <div id="operadores_selecionados"></div>
+            <div class="invalid-feedback">
+                Favor inserir <b>pelo menos um operador</b>.
+            </div>
         </fieldset>
+        <button class="btn btn-success" type="submit">Enviar</button>
     </form>
+
+
+    <script src="script/script.js"></script>
+    <script src="script/tomselect.js"></script>
+    <script src="script/formValidation.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+        integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+        crossorigin="anonymous"></script>
 </body>
 
-<script src="script/script.js"></script>
-<script src="script/tomselect.js"></script>
 
 </html>
